@@ -216,6 +216,9 @@ button{ font-family: var(--sans); cursor:pointer; border:none; }
 .exp-yr{ font-weight:700; font-size:14.5px; color: var(--black); }
 .exp-role{ font-weight:600; font-size:14px; margin-top:2px; }
 .exp-desc{ font-size:12.8px; color: #3a2c14; margin-top:3px; line-height:1.5; }
+.exp-highlights{ margin: 10px 0 0; padding-left: 18px; list-style: disc; }
+.exp-highlights li{ font-size:12.5px; color:#3a2c14; margin-bottom:8px; line-height:1.55; }
+.exp-highlights li:last-child{ margin-bottom:0; }
 .tag-row{ display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
 .tag-pill{ background: var(--black); color: var(--cream); font-size: 11px; font-weight:500; padding: 6px 13px; border-radius: 20px; }
 
@@ -405,7 +408,7 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
   <div class="wrap intro-grid">
     <div>
       <h2 class="hello">Hello,<br>I'm Karthik!</h2>
-      <p class="intro-text">I'm a final-year Computer Science student at Bennett University, graduating June 2026, and a Full-Stack Developer at OrbitAIM (Epack Prefab).A B2B sales AI automation platform running outreach across LinkedIn, WhatsApp, email, and cold calls. My focus is the backend — REST APIs, PostgreSQL schemas, and secure middleware — rounded out with React, Next.js, and TypeScript on the frontend.</p>
+      <p class="intro-text">I'm a Full-Stack Developer at OrbitAIM (Epack Prefab), a B2B sales-automation platform running outreach across LinkedIn, WhatsApp, email, and cold calls. I studied Computer Science Engineering at Bennett University. My focus is the backend — REST APIs, PostgreSQL schemas, and secure middleware — rounded out with React, Next.js, and TypeScript on the frontend.</p>
       <a class="search-pill" href="https://www.linkedin.com/in/karthik-ramakrishna-sure/" target="_blank" rel="noopener">Karthik Ramakrishna Sure</a>
     </div>
 
@@ -446,13 +449,19 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
     <div class="exp-card">
       <h3 class="block-title">Experience</h3>
       <div class="exp-item">
-        <div class="exp-yr">Apr – Jul 2026</div>
+        <div class="exp-yr">Apr 2026 – Present</div>
         <div class="exp-role">Full-Stack Developer — OrbitAIM (Epack Prefab)</div>
-        <div class="exp-desc">Built RESTful API endpoints for LinkedIn lead management, fixed campaign prospect-filtering bugs across LinkedIn/email/WhatsApp, implemented role-based access control middleware for secure multi-tenant access, resolved a real-time socket bug restoring live progress tracking, and built a credit-tracking system with PostgreSQL and Sequelize.</div>
+        <div class="exp-desc">Greater Noida, India</div>
+        <ul class="exp-highlights">
+          <li>Optimized high-traffic API endpoints with paginated queries and Redis-backed caching, reducing response times by 35% and database load by 40% across LinkedIn, WhatsApp, and email campaign dashboards.</li>
+          <li>Engineered role-based access control middleware across 31+ route files and 50+ permission mappings to secure multi-tenant access for a B2B SaaS sales-automation platform.</li>
+          <li>Built per-prospect credit tracking with PostgreSQL and Sequelize, preventing duplicate billing across 4+ campaign transactions and ensuring accurate credit reconciliation during cancellations.</li>
+          <li>Fixed prospect-filtering logic and a WebSocket room-mismatch bug across LinkedIn, WhatsApp, and email, restoring accurate real-time campaign progress.</li>
+        </ul>
       </div>
       <div class="tag-row">
-        <span class="tag-pill">#Type Script</span>
-        <span class="tag-pill">#React Js</span>
+        <span class="tag-pill">#TypeScript</span>
+        <span class="tag-pill">#React</span>
         <span class="tag-pill">#NodeJS</span>
         <span class="tag-pill">#Express</span>
         <span class="tag-pill">#PostgreSQL</span>
@@ -473,11 +482,11 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
         <span>React (Vite) admin + customer apps on a shared Express.js/MongoDB backend, with Stripe checkout end to end and JWT-based role separation.</span>
         <span class="click-hint">Click for GitHub / Demo →</span>
       </button>
-      <button class="proj-card" onclick="openModal('jobportal')">
+      <button class="proj-card" onclick="openModal('raoEstates')">
         <span class="ic">◆</span>
-        <b>Online Job Portal</b>
-        <span>Dual-role student/recruiter authentication with real-time application tracking and Cloudinary-backed resume uploads.</span>
-        <span class="click-hint">Click for GitHub / Demo →</span>
+        <b>Rao’s Estates · Freelance Project</b>
+        <span>Freelanced and built a production real-estate platform with property discovery, location-based browsing, lead-generation flows, and a secure Supabase admin dashboard for client-managed content.</span>
+        <span class="click-hint">View Live Site →</span>
       </button>
     </div>
   </div>
@@ -507,11 +516,15 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
         </div>
       </div>
       <div>
-        <div class="skill-cat-label">Backend &amp; Data</div>
+        <div class="skill-cat-label">Backend</div>
         <div class="pill-row">
           <span class="skill-pill">Node.js</span>
           <span class="skill-pill">Express.js</span>
           <span class="skill-pill">REST APIs</span>
+          <span class="skill-pill">WebSockets</span>
+        </div>
+        <div class="skill-cat-label" style="margin-top:20px;">Databases &amp; ORM</div>
+        <div class="pill-row">
           <span class="skill-pill">PostgreSQL</span>
           <span class="skill-pill">MongoDB</span>
           <span class="skill-pill">Redis</span>
@@ -524,9 +537,7 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
           <span class="skill-pill">GitHub</span>
           <span class="skill-pill">Docker</span>
           <span class="skill-pill">CI/CD</span>
-          <span class="skill-pill">AWS S3</span>
-          <span class="skill-pill">AWS EC2</span>
-          <span class="skill-pill">AWS RDS</span>
+          <span class="skill-pill">AWS (S3, EC2, RDS)</span>
         </div>
       </div>
     </div>
@@ -537,7 +548,7 @@ footer{ background: var(--black); color: #8b8778; text-align:center; padding: 22
 <section class="cta-section" id="contact">
   <div class="wrap">
     <div class="cta-title">Let's build something together.</div>
-    <p class="cta-sub">Graduating June 2026 · open to full-stack &amp; backend engineering roles.</p>
+    <p class="cta-sub">Open to full-stack &amp; backend engineering roles.</p>
     <div class="cta-links">
       <a class="cta-btn alt" href="mailto:karthikramakrishna29@gmail.com">Email me</a>
       <a class="cta-btn" href="https://github.com/SureSaiRamakrishnaKarthik" target="_blank" rel="noopener">GitHub</a>
@@ -565,10 +576,10 @@ const projects = {
     github: "https://github.com/SureSaiRamakrishnaKarthik",
     demo: "https://food-delivery-frontend-ipsq.onrender.com/"
   },
-  jobportal: {
-    title: "Online Job Portal",
-    github: "https://github.com/SureSaiRamakrishnaKarthik",
-    demo: "https://onlinejobportal-frontend.onrender.com/"
+  raoEstates: {
+    title: "Rao’s Estates",
+    demoLabel: "Live Site",
+    demo: "https://www.raoestates.online/"
   }
 };
 
@@ -577,9 +588,9 @@ function openModal(key){
   document.getElementById('modalTitle').textContent = p.title;
   const linksEl = document.getElementById('modalLinks');
   linksEl.innerHTML = `
-    <a class="modal-link gh" href="${p.github}" target="_blank" rel="noopener">💻 View on GitHub</a>
+    ${p.github ? `<a class="modal-link gh" href="${p.github}" target="_blank" rel="noopener">💻 View on GitHub</a>` : ''}
     ${p.demo
-      ? `<a class="modal-link demo" href="${p.demo}" target="_blank" rel="noopener">🚀 Live Demo</a>`
+      ? `<a class="modal-link demo" href="${p.demo}" target="_blank" rel="noopener">🚀 ${p.demoLabel || 'Live Demo'}</a>`
       : `<span class="modal-link disabled">🚀 Demo link — add yours</span>`}
   `;
   document.getElementById('modalOverlay').classList.add('open');
